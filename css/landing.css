@@ -1,0 +1,178 @@
+/*кастомные стили лендинга — то, чего нет в bootstrap */
+
+:root {
+    --pink: rgb(230, 93, 218);
+    --pink-dark: rgb(198, 62, 186);
+    --cream: #f1eee9;
+    --bs-body-font-family: "Didact Gothic", sans-serif;
+    --bs-body-font-size: 1.15rem;
+    --bs-body-color: #000;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: "Comfortaa", "Didact Gothic", sans-serif;
+    font-weight: 700;
+}
+
+.navbar-brand {
+    font-size: 1.6rem;
+}
+
+.navbar .nav-link {
+    font-size: 1.15rem;
+    color: #000;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--pink);
+}
+
+.btn-pink {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--pink);
+    --bs-btn-border-color: var(--pink);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--pink-dark);
+    --bs-btn-hover-border-color: var(--pink-dark);
+    --bs-btn-focus-shadow-rgb: 230, 93, 218;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--pink-dark);
+    --bs-btn-active-border-color: var(--pink-dark);
+    border-radius: 12px;
+}
+
+.btn-outline-dark {
+    border-radius: 12px;
+}
+
+.hero {
+    padding: 3rem 0 4rem;
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    line-height: 1.15;
+}
+
+.hero-lead {
+    font-size: 1.35rem;
+    max-width: 30rem;
+}
+
+.hero-img {
+    border-radius: 35px;
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+}
+
+.features {
+    background-color: var(--cream);
+    padding: 4rem 0;
+}
+
+.feature-card {
+    height: 100%;
+    background: #fff;
+    border: 2px solid transparent;
+    border-radius: 35px;
+    padding: 1.75rem 2rem;
+}
+
+.feature-card:hover {
+    border-color: var(--pink);
+}
+
+.feature-icon {
+    font-size: 2rem;
+    color: var(--pink);
+}
+
+.feature-card h3 {
+    font-size: 1.25rem;
+    margin: 0.75rem 0 0.5rem;
+}
+
+.feature-card p {
+    margin: 0;
+}
+
+.cta {
+    padding: 4rem 0;
+}
+
+.cta-box {
+    background-color: var(--pink);
+    color: #fff;
+    border-radius: 35px;
+    padding: 3rem 1.5rem;
+    text-align: center;
+}
+
+.cta-box h2 {
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+}
+
+.cta-box .btn {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+    border-radius: 12px;
+}
+
+.cta-box .btn:hover {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+.contacts {
+    padding: 1rem 0 4rem;
+}
+
+.contact-list li {
+    margin-bottom: 0.9rem;
+    display: flex;
+    gap: 0.75rem;
+    align-items: baseline;
+}
+
+.contact-list i {
+    color: var(--pink);
+}
+
+.contact-list a {
+    color: #000;
+    text-decoration: none;
+}
+
+.contact-list a:hover {
+    color: var(--pink);
+}
+
+.form-control:focus,
+.form-check-input:focus {
+    border-color: var(--pink);
+    box-shadow: 0 0 0 0.25rem rgba(230, 93, 218, 0.25);
+}
+
+.form-check-input:checked {
+    background-color: var(--pink);
+    border-color: var(--pink);
+}
+
+.site-footer {
+    background-color: rgb(197, 197, 197);
+    padding: 1.25rem 0;
+}
+
+.site-footer a {
+    color: #000;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--pink);
+}
